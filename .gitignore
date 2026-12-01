@@ -39,6 +39,7 @@ build/
 ### Projet : IntelliJ complet ###
 .idea/
 .idea_backup/
+.smarttomcat/
 
 ### Projet : secrets (jamais versionnés) ###
 application.properties

@@ -34,7 +34,7 @@ JDK 17, Maven, Tomcat 10.1, MySQL 8 démarré.
 ## Installation
 
 ```bash
-git clone [URL-DU-DEPOT]
+git clone https://github.com/Saad-Jebbour/Gestionrestaurant-jee.git
 cd Gestionrestaurant-jee
 ```
 
@@ -58,9 +58,9 @@ sont insérées si la base est vide.
 
 | Rôle | Identifiant | Mot de passe |
 |---|---|---|
-| Administrateur | [à compléter] | [à compléter] |
-| Serveur | [à compléter] | [à compléter] |
-| Cuisinier | [à compléter] | [à compléter] |
+| Administrateur | admin | Admin@2026 |
+| Serveur | serveur1 | Serveur@2026 |
+| Cuisinier | cuisto1 | Cuisto@2026 |
 
 ## Structure du projet
 
@@ -92,7 +92,8 @@ Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Auteurs
 
-- Saad Jebbour : utilisateurs, sécurité, plats, base de données
-- Noora [NOM] : commandes, UML, statistiques, rapport
+- Saad JEBBOUR : utilisateurs, sécurité, plats, base de données
+- Noora JGALI : commandes, UML, statistiques, rapport
 
-Encadrant : [nom]. Année universitaire 2026-2027.
+Encadrant : Mme. Bnider.
+Année universitaire 2026-2027.
